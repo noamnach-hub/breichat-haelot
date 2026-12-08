@@ -109,7 +109,7 @@
       <a href="#treatments">טיפולים</a>
       <a href="#yahel">יהל</a>
       <a href="#gallery">תמונות</a>
-      <a href="#booking">קביעת תור</a>
+      <!-- מוסתר זמנית: <a href="#booking">קביעת תור</a> -->
       <a href="#contact">יצירת קשר</a>
     </nav>
     <a class="btn btn-outline-light" href="https://wa.me/972523215057?text=%D7%94%D7%99%D7%99%20%D7%99%D7%94%D7%9C%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%91%D7%A8%D7%99%D7%9B%D7%AA%20%D7%94%D7%90%D7%9C%D7%95%D7%AA%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener">לתיאום</a>
@@ -309,7 +309,8 @@
   </section>
 
   <!-- BOOKING: קביעת תור. הטקסטים של כרטיסי הטיפולים נמצאים ב-assets/booking.js (TREATMENT_TEXT). -->
-  <section class="booking" id="booking" aria-labelledby="booking-title">
+  <!-- מוסתר זמנית לבקשת יהל. כדי להחזיר: למחוק את המילה hidden ואת style בשורה הבאה, ולהחזיר את הקישור בתפריט ואת booking.js בתחתית -->
+  <section class="booking" id="booking" aria-labelledby="booking-title" hidden style="display:none">
     <div class="bk-band">
       <div class="wrap">
         <div class="bk-eyebrow"><span class="dot" aria-hidden="true"></span>קביעת תור</div>
@@ -453,6 +454,6 @@
   });
 })();
 </script>
-<script src="assets/booking.js" defer></script>
+<!-- מוסתר זמנית: <script src="assets/booking.js" defer></script> -->
 </body>
 </html>
