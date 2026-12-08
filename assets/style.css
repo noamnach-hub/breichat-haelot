@@ -179,6 +179,9 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 footer .art{width:88px;height:88px;border-radius:50%;object-fit:cover;background:var(--turq)}
 footer .sig{display:flex;align-items:center;gap:14px}
 footer a{color:var(--white)}
+footer .policy{display:block;margin-top:24px;padding-top:18px;border-top:1px solid rgba(159,201,197,.25)}
+footer .policy h2{font-family:var(--display);font-size:1.1rem;font-weight:400;color:var(--white);margin:0 0 6px}
+footer .policy p{margin:0}
 @media (min-width:721px){footer{padding-bottom:32px}}
 
 /* mobile action bar */
