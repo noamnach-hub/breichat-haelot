@@ -97,6 +97,8 @@ section{padding:clamp(64px,9vw,120px) 0}
 .t-row:nth-of-type(even) figure{order:2}
 .t-row figure{margin:0;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(160deg,var(--shallow),var(--turq))}
 .t-row figure img{width:100%;height:100%;object-fit:cover}
+.t-row figure.vid{aspect-ratio:4/5;max-width:440px;justify-self:center;width:100%}
+.t-row figure video{display:block;width:100%;height:100%;object-fit:cover}
 .t-row h3{margin-bottom:14px}
 .t-row .sub{font-family:var(--display);font-size:1.4rem;line-height:1.3;color:var(--turq-deep);margin:-4px 0 16px}
 .t-row .for{color:var(--muted);font-size:.98rem;margin-bottom:22px}
